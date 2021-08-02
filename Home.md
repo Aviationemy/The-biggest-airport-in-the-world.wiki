@@ -1,0 +1,3 @@
+[The biggest airport in the world](https://aviationemy.com/the-biggest-airport-in-the-world/)
+
+As Rich countries rushed to increase their civil aviation capacity in the last decades, airports grew exponentially to keep ahead of the increased demands for passengers numbers, aircraft movement, and cargo. Different states understood the importance of airports and their impact on their economy. Countries, like the USA, China, Japan, and India constructed Mega-structured airports that ranked as the busiest airports in the world till today! but what is the biggest airport in the world by the area between all of these airports around the globe? Here.. in this article, Aviationemy will answer this question in detail.
